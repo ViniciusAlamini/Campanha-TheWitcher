@@ -13,3 +13,15 @@
   - [ ] Que tipo de monstro ela é, com que forma, fome e fraquezas.
   - [ ] O que ela quer da Isolde.
   - [ ] Se o Skarn, como bruxo, teria como reconhecer ou enfrentar a Lilit.
+
+## O pai da Seryth
+
+- O pai da [[Seryth Vaelthar]] **não morreu**.
+- Ele é um **Aen Elle** e faz parte da **Caçada Selvagem**.
+- A desenvolver:
+  - [ ] Como isso encaixa com a execução em praça pública: quem foi decapitado no lugar dele, ou se ele escapou na hora.
+  - [ ] De quem é a cabeça que o herdeiro dos aep Sulien guarda (hoje o resumo diz que é a de [[Caerwyn Vaelthar]]).
+  - [ ] Se a mãe da Seryth sabia que ele era Aen Elle.
+  - [ ] Se a Seryth também tem sangue Aen Elle, e o que isso significa para ela.
+  - [ ] Por que ele voltou para a Caçada, ou se sempre fez parte dela.
+  - [ ] Quando e como a Seryth descobre.
